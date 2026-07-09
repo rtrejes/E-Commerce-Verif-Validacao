@@ -45,7 +45,7 @@ import { roles } from './auth/roles/user-roles';
         Category,
       ],
       synchronize: true,
-      logging: true,
+      logging: false,
     }),
     UserModule,
     CategoryModule,
